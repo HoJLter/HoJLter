@@ -9,8 +9,7 @@
 </h2>
 
 <h3 align="center">
-  I'm a backend python developer🖥 <br>
-  from Nizhniy Novgorod, Russia 🏘
+  I'm a developer from Nizhniy Novgorod, Russia 🏘
 </h3>
 
 <h2 align="center">
